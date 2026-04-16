@@ -1,0 +1,124 @@
+name: Agent Tracking Issue
+description: Track the design/development of an Agent in the Claims Ecosystem
+title: "Agent: "
+labels: ["agent"]
+assignees: []
+body:
+  - type: input
+    id: team_lead
+    attributes:
+      label: Team Lead
+      placeholder: "@github-username"
+    validations:
+      required: false
+
+  - type: textarea
+    id: responsibilities
+    attributes:
+      label: Responsibilities
+      description: "Main functions/tasks of the agent"
+      placeholder: "Describe what this agent owns and does."
+    validations:
+      required: true
+
+  - type: textarea
+    id: key_features
+    attributes:
+      label: Key Features
+      placeholder: "List the main features planned for this agent."
+    validations:
+      required: true
+
+  - type: input
+    id: llm_model
+    attributes:
+      label: LLM Model to Use
+      placeholder: "e.g., GPT-4.1, o4-mini, Claude"
+    validations:
+      required: false
+
+  - type: input
+    id: tech_stack
+    attributes:
+      label: Tech Stack
+      placeholder: "e.g., Python/FastAPI/Postgres"
+    validations:
+      required: false
+
+  - type: textarea
+    id: integration_points
+    attributes:
+      label: Integration Points
+      placeholder: "Which other agents/systems does this connect to?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: ui_ux
+    attributes:
+      label: UI/UX Requirements
+      placeholder: "Describe expected interfaces or user flows."
+    validations:
+      required: false
+
+  - type: input
+    id: understanding_documentation
+    attributes:
+      label: Understanding Documentation (Y/N or link)
+      placeholder: "Y / N / https://..."
+    validations:
+      required: false
+
+  - type: input
+    id: block_diagram
+    attributes:
+      label: Block Diagram (Y/N or link)
+      placeholder: "Y / N / https://..."
+    validations:
+      required: false
+
+  - type: input
+    id: architecture_diagram
+    attributes:
+      label: Architecture Diagram (Y/N or link)
+      placeholder: "Y / N / https://..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: documentation_needed
+    attributes:
+      label: Documentation Needed
+      placeholder: "What needs to be documented?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: use_cases_flows
+    attributes:
+      label: Use Cases / Flows
+      placeholder: "List main use cases or flows for this agent."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Backlog
+        - Ready
+        - In Progress
+        - Blocked
+        - In Review
+        - Done
+    validations:
+      required: true
+
+  - type: textarea
+    id: comments
+    attributes:
+      label: Comments
+      placeholder: "Any additional notes or context."
+    validations:
+      required: false
